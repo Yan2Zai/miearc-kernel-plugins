@@ -7,7 +7,7 @@
       "apiVersion": 1,
       "sha256": "7c6e8c48b3429d0bc2538c8637c1f3e5589b18ef1a38cf2c2813d5fc7a2a9807",
       "size": 62252192,
-      "minAppVersionCode": 35,
+      "minAppVersionCode": 1,
       "url": "miearc-kernel-sing-box-1.14.10-arm64-v8a.zip",
       "zipSha256": "e8f748530e544678760c3d9fe6b4ab2fea432eabbf10255b2ba2edfc93b6e78c"
     },
@@ -18,7 +18,7 @@
       "apiVersion": 1,
       "sha256": "0262eff09123dd05acca16d14481c665380341d92ba0f78757df788060901b05",
       "size": 65972608,
-      "minAppVersionCode": 35,
+      "minAppVersionCode": 1,
       "url": "miearc-kernel-sing-box-1.14.10-x86_64.zip",
       "zipSha256": "4a44ff68fb762303f87c8db52aed15097c232c3643bf453333733ff7dedd8738"
     },
@@ -29,7 +29,7 @@
       "apiVersion": 1,
       "sha256": "01ac1cfa7141131d5903f1fc49f784b00cd2c20ecc54762a8021a49026e81cb6",
       "size": 63123624,
-      "minAppVersionCode": 35,
+      "minAppVersionCode": 1,
       "url": "miearc-kernel-mihomo-1.19.35-arm64-v8a.zip",
       "zipSha256": "1988dd3371b6427a4d69c755341ca8645a086d68079a6575df772a90a3055876"
     },
@@ -40,7 +40,7 @@
       "apiVersion": 1,
       "sha256": "58dbe5d54f3729669777cbda9131852e83f5fe8c41f74cef2a14c65126196619",
       "size": 67795752,
-      "minAppVersionCode": 35,
+      "minAppVersionCode": 1,
       "url": "miearc-kernel-mihomo-1.19.35-x86_64.zip",
       "zipSha256": "8d3d414a44e0d0568934c37fab698b7b0ba74949305e872bc6f4b6c50246db0c"
     }
